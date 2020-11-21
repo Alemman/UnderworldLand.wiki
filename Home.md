@@ -3,7 +3,7 @@
 Arturo Maldonado Castillo, Gustavo Ángel Alemán Hernández<br><br>
 Nombre equipo: Argus.<br><br>
 Nombre del juego: Underworld Land<br><br>
-Repositorio: https://github.com/Alemman/UnderworldLand.git1 <br><br>
+Repositorio: https://github.com/Alemman/UnderworldLand.git <br><br>
 
 # Visión General
 _a)Escriba un párrafo corto (3–6 oraciones) que explique su juego. (Esto a veces se llama “la plática de elevador” o elevador pitch: un breve resumen utilizado para describir rápida y simplemente una idea o producto durante un viaje en elevador de 30 segundos)._
