@@ -112,5 +112,5 @@ _e)¿Qué hace que el juego sea "divertido"? Algunos jugadores pueden disfrutar 
 
 **Los jugadores se divertirán con este juego cuando superen los niveles mientras aprenden a usarlo sintiéndose como el personaje en ese mundo**
 
-#diagrama de clases 
+# diagrama de clases 
 **en construccion**
