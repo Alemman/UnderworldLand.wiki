@@ -111,3 +111,6 @@ _d)¿Qué estado(s) emocional(es) intenta provocar el juego: felicidad, emoción
 _e)¿Qué hace que el juego sea "divertido"? Algunos jugadores pueden disfrutar de los gráficos, la música, la historia o las emociones evocadas por el juego. Otras características que los jugadores pueden disfrutar incluyenla_
 
 **Los jugadores se divertirán con este juego cuando superen los niveles mientras aprenden a usarlo sintiéndose como el personaje en ese mundo**
+
+#diagrama de clases 
+**en construccion**
