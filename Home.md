@@ -113,4 +113,6 @@ _e)¿Qué hace que el juego sea "divertido"? Algunos jugadores pueden disfrutar 
 **Los jugadores se divertirán con este juego cuando superen los niveles mientras aprenden a usarlo sintiéndose como el personaje en ese mundo**
 
 # Diagrama de clases
+http://www.plantuml.com/plantuml/png/ZL1TQiCm37xtAVIORgG726Fq01liOHSGjje9RASe3brXXvyqKqmyDlfYvylt8-ixB0Mbh2cwnGjHXeTnX5VAwmRZ-GOdU4nKFkOmbEkPTZ3PvJIai5VPouo1n5HHl_J7e98V_v4Z_IjevDFNVWzTP4zlujoTmUFu31UCqTdnUnMmktAgDAyjnhBy8RsnLTmFggIpBc7M4ZcpPvGthPi3GYKqE0XUXfsP6sek8JzBQ1YlQy065umipavRdJwvg9bp8JcY9sWDkMxyPE-Jgkw84oPwvqGJMD19pGVAOKtn6m00
+
 ## **UnderWorld Land**
